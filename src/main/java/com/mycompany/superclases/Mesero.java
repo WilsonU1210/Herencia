@@ -2,6 +2,7 @@
 package com.mycompany.superclases;
 
 public class Mesero extends Empleado{
+    //Creacion de la SubClase Mesero para la superclase Emppleaado
     int numeroMesa=0;
     String propinas="";
     public String getPropinas(){

@@ -9,6 +9,7 @@ package com.mycompany.superclases;
  * @author juniw
  */
 public class Cocinero extends Empleado{
+    //Creacion de la SubClase Cocinero para la SuperClase Empleado
     String especialidad="";
     String turno="";
     
