@@ -13,6 +13,7 @@ public class Superclases {
         Wilson.setPropinas("100.000");
         
         System.out.println("Esto es: " + Wilson.getPropinas());
+        System.out.println("Estoy perdido");
         
         
     }
