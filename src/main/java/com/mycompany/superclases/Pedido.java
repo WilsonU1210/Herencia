@@ -9,6 +9,7 @@ package com.mycompany.superclases;
  * @author juniw
  */
 public class Pedido {
+    // Creacion de la Superclase Pedido con sus respectivos atributos
     String numero="";
     String fecha="";
     String hora="";
