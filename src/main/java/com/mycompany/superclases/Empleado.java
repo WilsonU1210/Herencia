@@ -2,6 +2,7 @@
 package com.mycompany.superclases;
 
 public class Empleado {
+    /*Creo la super clase Empleado*/
     String nombre="";
     String documento="";
     String telefono="";
