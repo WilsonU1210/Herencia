@@ -2,10 +2,7 @@
 
 package com.mycompany.superclases;
 
-/**
- *
- * @author juniw
- */
+
 public class Superclases {
 
     public static void main(String[] args) {
